@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://rail-son.github.io/pt</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://rail-son.github.io/pt" />
+<xhtml:link rel="alternate" hreflang="en" href="https://rail-son.github.io/en" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://rail-son.github.io/pt" />
+</url>
+<url>
+<loc>https://rail-son.github.io/en</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://rail-son.github.io/pt" />
+<xhtml:link rel="alternate" hreflang="en" href="https://rail-son.github.io/en" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://rail-son.github.io/pt" />
+</url>
+<url>
+<loc>https://rail-son.github.io/pt/projetos</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://rail-son.github.io/pt/projetos" />
+<xhtml:link rel="alternate" hreflang="en" href="https://rail-son.github.io/en/projects" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://rail-son.github.io/pt/projetos" />
+</url>
+<url>
+<loc>https://rail-son.github.io/en/projects</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://rail-son.github.io/pt/projetos" />
+<xhtml:link rel="alternate" hreflang="en" href="https://rail-son.github.io/en/projects" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://rail-son.github.io/pt/projetos" />
+</url>
+<url>
+<loc>https://rail-son.github.io/pt/projetos/saga</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://rail-son.github.io/pt/projetos/saga" />
+<xhtml:link rel="alternate" hreflang="en" href="https://rail-son.github.io/en/projects/saga" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://rail-son.github.io/pt/projetos/saga" />
+</url>
+<url>
+<loc>https://rail-son.github.io/en/projects/saga</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://rail-son.github.io/pt/projetos/saga" />
+<xhtml:link rel="alternate" hreflang="en" href="https://rail-son.github.io/en/projects/saga" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://rail-son.github.io/pt/projetos/saga" />
+</url>
+<url>
+<loc>https://rail-son.github.io/pt/projetos/vaiquerifa</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://rail-son.github.io/pt/projetos/vaiquerifa" />
+<xhtml:link rel="alternate" hreflang="en" href="https://rail-son.github.io/en/projects/vaiquerifa" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://rail-son.github.io/pt/projetos/vaiquerifa" />
+</url>
+<url>
+<loc>https://rail-son.github.io/en/projects/vaiquerifa</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://rail-son.github.io/pt/projetos/vaiquerifa" />
+<xhtml:link rel="alternate" hreflang="en" href="https://rail-son.github.io/en/projects/vaiquerifa" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://rail-son.github.io/pt/projetos/vaiquerifa" />
+</url>
+<url>
+<loc>https://rail-son.github.io/pt/projetos/nexo</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://rail-son.github.io/pt/projetos/nexo" />
+<xhtml:link rel="alternate" hreflang="en" href="https://rail-son.github.io/en/projects/nexo" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://rail-son.github.io/pt/projetos/nexo" />
+</url>
+<url>
+<loc>https://rail-son.github.io/en/projects/nexo</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://rail-son.github.io/pt/projetos/nexo" />
+<xhtml:link rel="alternate" hreflang="en" href="https://rail-son.github.io/en/projects/nexo" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://rail-son.github.io/pt/projetos/nexo" />
+</url>
+</urlset>
